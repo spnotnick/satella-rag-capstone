@@ -1,6 +1,6 @@
 Satella-0.8B RAG Project (Windows Only)
 This is an offline question answering system. It searches through a local download of Wikipedia (minus the pictures),
-grabs the most relevant passages from the article it finds, and then passes both the best passages and the original question to the LLM runnign on C++.
+grabs the most relevant passages from the article it finds, and then passes both the best passages and the original question to the LLM running on C++ and python.
 
 
 This is a capstone project by Nicolas Sepello. The goal was to learn how LLM inference works at the implementation level, and then build a useful program on top of it.
