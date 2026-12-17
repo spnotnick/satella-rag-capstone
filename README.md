@@ -3,7 +3,7 @@ This is an offline question answering system. It searches through a local downlo
 grabs the most relevant passages from the article it finds, and then passes both the best passages and the original question to the LLM running on C++ and python.
 
 
-This is a capstone project by Nicolas Sepello. The goal was to learn how LLM inference works at the implementation level, and then build a useful program on top of it.
+This is a capstone project by spnotnick. The goal was to learn how LLM inference works at the implementation level, and then build a useful program on top of it.
 
 
 How it works:
